@@ -1,0 +1,51 @@
+# MATLAB autosave files
+*.asv
+*.m~
+*.autosave
+
+# MATLAB temporary files
+*.tmp
+*.temp
+
+# MATLAB code analyzer reports
+*.mlint
+
+# Simulink cache and generated files
+slprj/
+*.slxc
+*.slx.autosave
+*.mdl.autosave
+
+# MATLAB generated folders
+codegen/
+mex/
+html/
+
+# Simulink / Stateflow generated files
+*_ert_rtw/
+*_grt_rtw/
+*_rtw/
+*.rtw
+
+# MEX compiled files
+*.mexw64
+*.mexw32
+*.mexa64
+*.mexmaci64
+
+# Windows / macOS system files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# Large result files - uncomment if needed
+# *.mat
+# *.fig
+# *.xlsx
+# *.csv
